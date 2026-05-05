@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Autojourney</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 620px;
+        min-height: 80px;
+        background: linear-gradient(135deg, #0a0a2e 0%, #1a0533 50%, #0d1b3e 100%);
+        color: rgba(255, 255, 255, 0.92);
+        font-family: 'gg sans', Arial, sans-serif;
+        overflow: hidden;
+      }
+
+      /* Animated background glow orbs */
+      body::before,
+      body::after {
+        content: '';
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(60px);
+        pointer-events: none;
+        z-index: 0;
+      }
+      body::before {
+        width: 260px;
+        height: 260px;
+        background: radial-gradient(circle, rgba(0, 212, 255, 0.18) 0%, transparent 70%);
+        top: -80px;
+        right: -60px;
+      }
+      body::after {
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle, rgba(168, 85, 247, 0.16) 0%, transparent 70%);
+        bottom: -60px;
+        left: -40px;
+      }
+
+      #tip {
+        position: relative;
+        z-index: 1;
+        font-size: 15px;
+        line-height: 1.6;
+        padding: 14px 18px;
+        overflow: hidden;
+        vertical-align: middle;
+
+        /* Glass card effect */
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 14px;
+        margin: 10px;
+        box-shadow:
+          0 8px 32px rgba(0, 0, 0, 0.4),
+          inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      }
+
+      #tip a {
+        color: #00d4ff;
+        text-decoration: none;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+        transition: all 0.2s ease;
+      }
+
+      #tip a:hover {
+        color: #a855f7;
+        text-shadow: 0 0 12px rgba(168, 85, 247, 0.5);
+        text-decoration: underline;
+      }
+
+      #tip .icon {
+        width: 30px;
+        display: inline-block;
+        vertical-align: middle;
+        margin: 0 5px;
+        filter: drop-shadow(0 0 4px rgba(0, 212, 255, 0.4));
+      }
+
+      #tip .image {
+        margin-top: 16px;
+        width: 100%;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="tip"></div>
+    <script src="./popup.js"></script>
+  </body>
+</html>

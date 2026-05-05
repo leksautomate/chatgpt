@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "AutoGPT - Auto send ChatGPT/Sora prompts and download images/videos"
+  },
+  "extDescription": {
+    "message": "ChatGPT/Sora efficiency extension, batch automatic sending prompts and downloading images/videos, prompts management, and more."
+  }
+}

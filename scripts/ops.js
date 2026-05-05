@@ -1,0 +1,3 @@
+"use strict";(function(){const c="gpt",u="FxMbCBUQDhYaAhIRCBsSCRMVDh0aAhkbDhkeARsbCR8=";function r(){function a(){return Array.from(document.querySelectorAll(".PromptWork")).map(o=>{const i=(o.querySelector("textarea.input")?.value||"").trim(),e=(o.querySelector(".output")?.innerText||"").trim();return!e||e==="\u8F93\u51FA\u4E0E\u8F93\u5165\u76F8\u540C"?i:e}).filter(o=>!!o).join(`
+
+`)}const n=location.ancestorOrigins?.item(0)||"https://discord.com";window.addEventListener("message",t=>{t.origin===n&&t.data?.id&&t.data?.to==="ops"&&t.data?.from==="autosail"&&window.parent.postMessage({from:"ops",to:"autosail",id:t.data.id,prompts:a()},n)},!1)}const s=setInterval(()=>{document.body&&(clearInterval(s),document.body.style.userSelect="text",r())},300)})();

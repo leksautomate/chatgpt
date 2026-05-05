@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "AutoGPT - 批量自動發送 ChatGPT/Sora 提示詞與下載圖片/视频" },
+  "extDescription": {
+    "message": "ChatGPT/Sora 提效插件，支持批量自動發送，文生圖/视频，圖生圖/视频（單張/多張混合），自動下載海量圖片，以及提示詞管理"
+  }
+}

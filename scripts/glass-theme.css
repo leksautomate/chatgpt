@@ -1,0 +1,872 @@
+/* =========================================================
+   GLASS / GLASSMORPHISM THEME  –  AutoJourney Extension
+   Palette: Deep Space Navy · Electric Cyan · Vivid Violet
+   ========================================================= */
+
+/* ── CSS Custom Properties ─────────────────────────────── */
+.auto-midjourney-root,
+.auto-midjourney-root * {
+  --glass-bg:          rgba(15, 12, 41, 0.72);
+  --glass-surface:     rgba(255, 255, 255, 0.06);
+  --glass-surface-2:   rgba(255, 255, 255, 0.10);
+  --glass-surface-3:   rgba(255, 255, 255, 0.15);
+  --glass-border:      rgba(255, 255, 255, 0.14);
+  --glass-border-2:    rgba(255, 255, 255, 0.22);
+  --glass-blur:        blur(22px);
+  --glass-shadow:      0 8px 40px rgba(0, 0, 0, 0.55), 0 2px 12px rgba(0, 0, 0, 0.35);
+  --glass-glow-cyan:   0 0 24px rgba(0, 212, 255, 0.25);
+  --glass-glow-violet: 0 0 24px rgba(168, 85, 247, 0.25);
+
+  --accent-cyan:   #00d4ff;
+  --accent-violet: #a855f7;
+  --accent-pink:   #f472b6;
+  --accent-green:  #06ffa5;
+
+  --text-primary:   rgba(255, 255, 255, 0.95);
+  --text-secondary: rgba(255, 255, 255, 0.62);
+  --text-muted:     rgba(255, 255, 255, 0.38);
+
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  22px;
+
+  color: var(--text-primary) !important;
+}
+
+/* ── Main Container ─────────────────────────────────────── */
+.auto-midjourney-container {
+  background: linear-gradient(160deg,
+      rgba(10, 10, 40, 0.96) 0%,
+      rgba(20, 5, 52, 0.96) 45%,
+      rgba(8, 20, 58, 0.96) 100%) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  -webkit-backdrop-filter: var(--glass-blur) !important;
+  border-left: 1px solid var(--glass-border-2) !important;
+  box-shadow:
+    -4px 0 60px rgba(0, 0, 0, 0.6),
+    inset 1px 0 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ── Sidebar ────────────────────────────────────────────── */
+.auto-midjourney-sidebar {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-left: 1px solid var(--glass-border) !important;
+}
+
+.auto-midjourney-sidebar > div > div {
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-md) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-sidebar > div > div:hover {
+  background: var(--glass-surface-2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+/* ── Header ─────────────────────────────────────────────── */
+.auto-midjourney-header {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-bottom: 1px solid var(--glass-border) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+}
+
+.auto-midjourney-header-close {
+  color: var(--text-secondary) !important;
+  background: var(--glass-surface) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-header-close:hover {
+  background: rgba(255, 80, 80, 0.2) !important;
+  color: #ff6b6b !important;
+  opacity: 1 !important;
+}
+
+/* ── Title & Version ────────────────────────────────────── */
+.auto-midjourney-title img {
+  border: 1px solid var(--glass-border-2) !important;
+  box-shadow: var(--glass-glow-cyan) !important;
+}
+
+.auto-midjourney-title-text {
+  color: var(--text-primary) !important;
+  background: linear-gradient(90deg, #ffffff, var(--accent-cyan)) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+.auto-midjourney-title-version {
+  color: var(--text-muted) !important;
+}
+
+/* ── Links / Icon Row ───────────────────────────────────── */
+.auto-midjourney-links li {
+  color: var(--text-secondary) !important;
+  transition: color 0.2s, opacity 0.2s !important;
+}
+
+.auto-midjourney-links li:hover {
+  color: var(--accent-cyan) !important;
+  opacity: 1 !important;
+}
+
+/* ── Tabs Wrapper ───────────────────────────────────────── */
+.auto-midjourney-tabs-wrapper {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border-bottom: 1px solid var(--glass-border) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Ant Design Tabs override */
+.auto-midjourney-root .ant-tabs-nav {
+  background: transparent !important;
+}
+
+.auto-midjourney-root .ant-tabs-tab {
+  color: var(--text-muted) !important;
+  transition: color 0.2s !important;
+}
+
+.auto-midjourney-root .ant-tabs-tab:hover {
+  color: var(--accent-cyan) !important;
+}
+
+.auto-midjourney-root .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--accent-cyan) !important;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5) !important;
+}
+
+.auto-midjourney-root .ant-tabs-ink-bar {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet)) !important;
+  box-shadow: 0 0 10px var(--accent-cyan) !important;
+}
+
+/* ── Tab Panel / Body ───────────────────────────────────── */
+.auto-midjourney-tabpanel,
+.auto-midjourney-body {
+  background: transparent !important;
+}
+
+/* ── Toolbar Buttons ────────────────────────────────────── */
+.auto-midjourney-toolbar-button {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+  backdrop-filter: blur(8px) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-toolbar-button:hover {
+  background: var(--glass-surface-2) !important;
+  border-color: var(--accent-cyan) !important;
+  color: var(--accent-cyan) !important;
+  box-shadow: var(--glass-glow-cyan) !important;
+}
+
+.auto-midjourney-toolbar-info {
+  background: linear-gradient(135deg, rgba(10, 112, 245, 0.7), rgba(0, 212, 255, 0.5)) !important;
+  border-color: rgba(0, 212, 255, 0.5) !important;
+  color: #fff !important;
+  box-shadow: 0 0 16px rgba(0, 212, 255, 0.3) !important;
+}
+
+.auto-midjourney-toolbar-info:hover {
+  background: linear-gradient(135deg, rgba(10, 112, 245, 0.9), rgba(0, 212, 255, 0.7)) !important;
+  box-shadow: 0 0 24px rgba(0, 212, 255, 0.5) !important;
+}
+
+.auto-midjourney-toolbar-pause {
+  background: linear-gradient(135deg, rgba(250, 176, 5, 0.7), rgba(255, 200, 50, 0.5)) !important;
+  border-color: rgba(250, 176, 5, 0.5) !important;
+  color: #fff !important;
+  box-shadow: 0 0 16px rgba(250, 176, 5, 0.3) !important;
+}
+
+.auto-midjourney-toolbar-resume {
+  background: linear-gradient(135deg, rgba(0, 179, 101, 0.7), rgba(6, 255, 165, 0.5)) !important;
+  border-color: rgba(6, 255, 165, 0.5) !important;
+  color: #fff !important;
+  box-shadow: 0 0 16px rgba(6, 255, 165, 0.3) !important;
+}
+
+.auto-midjourney-toolbar-resume-auto {
+  background: linear-gradient(135deg, rgba(121, 80, 242, 0.7), rgba(168, 85, 247, 0.5)) !important;
+  border-color: rgba(168, 85, 247, 0.5) !important;
+  color: #fff !important;
+  box-shadow: var(--glass-glow-violet) !important;
+}
+
+.auto-midjourney-toolbar-stop {
+  background: linear-gradient(135deg, rgba(255, 77, 79, 0.7), rgba(255, 120, 117, 0.5)) !important;
+  border-color: rgba(255, 77, 79, 0.5) !important;
+  color: #fff !important;
+  box-shadow: 0 0 16px rgba(255, 77, 79, 0.3) !important;
+}
+
+/* ── Create Selector Button ─────────────────────────────── */
+.auto-midjourney-create-selector-button {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.12), rgba(168, 85, 247, 0.12)) !important;
+  border: 1px solid rgba(0, 212, 255, 0.3) !important;
+  color: var(--accent-cyan) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-create-selector-button:hover {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.22), rgba(168, 85, 247, 0.22)) !important;
+  box-shadow: var(--glass-glow-cyan) !important;
+}
+
+/* ── Avatar / Account ────────────────────────────────────── */
+.auto-midjourney-avatar strong {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(168, 85, 247, 0.2)) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+.auto-midjourney-avatar strong:hover {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.35), rgba(168, 85, 247, 0.35)) !important;
+}
+
+.auto-midjourney-avatar-guide {
+  color: var(--accent-cyan) !important;
+}
+
+.auto-midjourney-avatar-subscribe {
+  background: linear-gradient(135deg, rgba(202, 138, 4, 0.15), rgba(250, 176, 5, 0.1)) !important;
+  border-color: rgba(202, 138, 4, 0.4) !important;
+  color: #fcc419 !important;
+}
+
+/* ── Text Inputs / Mentions ──────────────────────────────── */
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-scroll,
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-input {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+  caret-color: var(--accent-cyan) !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-scroll:hover,
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-input:hover {
+  border-color: var(--glass-border-2) !important;
+}
+
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-scroll:focus,
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-input:focus,
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-scroll:focus-within,
+.autojourney-tiptap-mentions > .autojourney-tiptap-mentions-input:focus-within {
+  border-color: var(--accent-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15), var(--glass-glow-cyan) !important;
+}
+
+.autojourney-tiptap-mentions .autojourney-tiptap-mentions-input p.is-editor-empty:first-child:before {
+  color: var(--text-muted) !important;
+}
+
+/* ── Ant Input overrides ────────────────────────────────── */
+.auto-midjourney-root .ant-input,
+.auto-midjourney-root .ant-input-affix-wrapper,
+.auto-midjourney-root textarea {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.auto-midjourney-root .ant-input::placeholder,
+.auto-midjourney-root textarea::placeholder {
+  color: var(--text-muted) !important;
+}
+
+.auto-midjourney-root .ant-input:hover,
+.auto-midjourney-root .ant-input-affix-wrapper:hover {
+  border-color: var(--glass-border-2) !important;
+}
+
+.auto-midjourney-root .ant-input:focus,
+.auto-midjourney-root .ant-input-affix-wrapper-focused {
+  border-color: var(--accent-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15) !important;
+}
+
+/* ── Select / Dropdown ──────────────────────────────────── */
+.auto-midjourney-root .ant-select-selector {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.auto-midjourney-root .ant-select-selection-placeholder {
+  color: var(--text-muted) !important;
+}
+
+.auto-midjourney-root .ant-select-arrow {
+  color: var(--text-secondary) !important;
+}
+
+.auto-midjourney-root .ant-select-dropdown {
+  background: rgba(15, 12, 52, 0.95) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  -webkit-backdrop-filter: var(--glass-blur) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--glass-shadow) !important;
+}
+
+.auto-midjourney-root .ant-select-item {
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.auto-midjourney-root .ant-select-item-option-selected,
+.auto-midjourney-root .ant-select-item-option-active {
+  background: var(--glass-surface-2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+/* ── Ant Design Buttons (generic) ───────────────────────── */
+.auto-midjourney-root .ant-btn {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border-2) !important;
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-root .ant-btn:hover {
+  background: var(--glass-surface-2) !important;
+  border-color: var(--accent-cyan) !important;
+  color: var(--accent-cyan) !important;
+}
+
+.auto-midjourney-root .ant-btn-primary {
+  background: linear-gradient(135deg, #0a70f5, var(--accent-cyan)) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+  box-shadow: 0 0 16px rgba(0, 212, 255, 0.3) !important;
+}
+
+.auto-midjourney-root .ant-btn-primary:hover {
+  box-shadow: 0 0 24px rgba(0, 212, 255, 0.5) !important;
+  filter: brightness(1.1) !important;
+}
+
+.auto-midjourney-root .ant-btn-default.ant-btn-dangerous {
+  border-color: rgba(255, 77, 79, 0.5) !important;
+  color: #ff7875 !important;
+}
+
+/* ── Cards / Panels ─────────────────────────────────────── */
+.autojourney-select-vars-item {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-lg) !important;
+  backdrop-filter: blur(8px) !important;
+  transition: border-color 0.25s, box-shadow 0.25s !important;
+}
+
+.autojourney-select-vars-item:hover {
+  border-color: var(--glass-border-2) !important;
+  box-shadow: var(--glass-glow-violet) !important;
+}
+
+.autojourney-select-vars-item-selected {
+  border-color: var(--accent-cyan) !important;
+  box-shadow: var(--glass-glow-cyan) !important;
+}
+
+.autojourney-select-vars-item-avatar {
+  background: linear-gradient(135deg, var(--accent-violet), var(--accent-cyan)) !important;
+  color: #fff !important;
+}
+
+.autojourney-select-vars-item-name span {
+  color: var(--text-muted) !important;
+}
+
+/* ── Tags ───────────────────────────────────────────────── */
+.auto-midjourney-root .ant-tag {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.autojourney-select-vars-tag {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border-2) !important;
+  color: var(--text-secondary) !important;
+  border-radius: 14px !important;
+}
+
+.autojourney-select-vars-tag-selected {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(168, 85, 247, 0.15)) !important;
+  border-color: var(--accent-cyan) !important;
+  color: var(--accent-cyan) !important;
+}
+
+/* ── Prompt / Mentions area ──────────────────────────────── */
+.autojourney-prompt-create-mentions {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.autojourney-mentions-group-addon {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-secondary) !important;
+}
+
+/* ── Image & File Previews ───────────────────────────────── */
+.autojourney-prompt-selected-image-wrapper {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.autojourney-prompt-selected-image-placeholder {
+  background: var(--glass-surface) !important;
+  color: var(--text-muted) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.autojourney-uploaded-file-preview-audio {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border) !important;
+}
+
+.autojourney-select-images-image-wrapper {
+  background: var(--glass-surface-2) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.autojourney-select-images-image-wrapper-selected {
+  border: 2px solid var(--accent-cyan) !important;
+  box-shadow: var(--glass-glow-cyan) !important;
+}
+
+.autojourney-select-images-uploader {
+  background: var(--glass-surface) !important;
+  border: 1px dashed var(--glass-border-2) !important;
+  border-radius: var(--radius-lg) !important;
+}
+
+/* ── Dropzone ────────────────────────────────────────────── */
+.autojourney-describe-dropzone {
+  background: var(--glass-surface) !important;
+  border: 2px dashed var(--glass-border-2) !important;
+  border-radius: var(--radius-xl) !important;
+}
+
+.autojourney-describe-dropzone-hover {
+  background: rgba(0, 212, 255, 0.08) !important;
+  border-color: var(--accent-cyan) !important;
+}
+
+.autojourney-describe-dropzone-label div {
+  color: var(--accent-cyan) !important;
+}
+
+.autojourney-describe-dropzone-label strong {
+  color: #e0c97f !important;
+}
+
+.autojourney-describe-dropzone-label p,
+.autojourney-describe-dropzone-label em {
+  color: var(--text-secondary) !important;
+}
+
+/* ── Download button ────────────────────────────────────── */
+.autojourney-download-button {
+  background: linear-gradient(135deg, rgba(6, 255, 165, 0.15), rgba(0, 212, 255, 0.1)) !important;
+  border: 1px solid rgba(6, 255, 165, 0.3) !important;
+  color: var(--accent-green) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.2s ease !important;
+}
+
+.autojourney-download-button:hover {
+  box-shadow: 0 0 16px rgba(6, 255, 165, 0.3) !important;
+}
+
+/* ── Settings Group ─────────────────────────────────────── */
+.auto-midjourney-settings-group {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: 16px !important;
+}
+
+/* ── Rename Modal ────────────────────────────────────────── */
+.aj-rename-modal {
+  border-top: 1px solid var(--glass-border) !important;
+}
+
+.aj-rename-preview {
+  border-left: 1px solid var(--glass-border) !important;
+}
+
+.aj-rename-rules {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.aj-rename-rule-sortable {
+  background: var(--glass-surface-2) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+.aj-rename-rules-reset,
+.aj-rename-modal h3 > span {
+  color: var(--text-muted) !important;
+}
+
+/* ── Modals (Ant Design) ─────────────────────────────────── */
+.auto-midjourney-root .ant-modal-content {
+  background: rgba(12, 10, 36, 0.92) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  -webkit-backdrop-filter: var(--glass-blur) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: var(--glass-shadow) !important;
+  color: var(--text-primary) !important;
+}
+
+.auto-midjourney-root .ant-modal-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--glass-border) !important;
+}
+
+.auto-midjourney-root .ant-modal-title {
+  color: var(--text-primary) !important;
+}
+
+.auto-midjourney-root .ant-modal-close {
+  color: var(--text-secondary) !important;
+}
+
+.auto-midjourney-root .ant-modal-footer {
+  border-top: 1px solid var(--glass-border) !important;
+}
+
+/* ── Popovers / Tooltips ────────────────────────────────── */
+.auto-midjourney-root .ant-popover-inner,
+.ant-popover-inner {
+  background: rgba(15, 12, 46, 0.94) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--glass-shadow) !important;
+}
+
+.auto-midjourney-root .ant-tooltip-inner {
+  background: rgba(10, 8, 32, 0.9) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+/* ── Suggestion / Autocomplete list ─────────────────────── */
+.aj-tt-sug {
+  background: rgba(12, 10, 40, 0.95) !important;
+  backdrop-filter: var(--glass-blur) !important;
+  -webkit-backdrop-filter: var(--glass-blur) !important;
+  border: 1px solid var(--glass-border-2) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--glass-shadow) !important;
+}
+
+.aj-tt-sug-item {
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.15s ease !important;
+}
+
+.aj-tt-sug-item:hover,
+.aj-tt-sug-item-selected {
+  background: var(--glass-surface-2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+.aj-tt-sug-item-label {
+  color: var(--text-primary) !important;
+}
+
+.aj-tt-sug-item-preview {
+  color: var(--text-muted) !important;
+}
+
+/* ── Chip tags in editor ─────────────────────────────────── */
+.aj-tt-var-chip {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.25), rgba(0, 212, 255, 0.15)) !important;
+  border: 1px solid rgba(168, 85, 247, 0.4) !important;
+  color: var(--accent-violet) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.aj-tt-media-chip {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(6, 255, 165, 0.1)) !important;
+  border: 1px solid rgba(0, 212, 255, 0.35) !important;
+  color: var(--accent-cyan) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.aj-tt-tag-chip {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.2), rgba(168, 85, 247, 0.15)) !important;
+  border: 1px solid rgba(244, 114, 182, 0.4) !important;
+  color: var(--accent-pink) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+/* ── Scrollbars ──────────────────────────────────────────── */
+.auto-midjourney-root ::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.auto-midjourney-root ::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 99px;
+}
+
+.auto-midjourney-root ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 99px;
+}
+
+.auto-midjourney-root ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.4);
+}
+
+/* ── Dividers / Borders ──────────────────────────────────── */
+.auto-midjourney-root .ant-divider {
+  border-color: var(--glass-border) !important;
+}
+
+/* ── Misc text color cleanup ─────────────────────────────── */
+.auto-midjourney-root .ant-form-item-label > label {
+  color: var(--text-secondary) !important;
+}
+
+.auto-midjourney-root .ant-typography,
+.auto-midjourney-root p,
+.auto-midjourney-root span:not(.ant-tabs-tab-btn),
+.auto-midjourney-root label {
+  color: inherit !important;
+}
+
+.autojourney-select-vars-empty .ant-result-title {
+  color: var(--text-secondary) !important;
+}
+
+.autojourney-select-vars-empty-icon {
+  color: var(--text-muted) !important;
+}
+
+.auto-midjourney-describe-add-urls b {
+  color: var(--accent-cyan) !important;
+}
+
+.autojourney-describe-add-urls {
+  color: var(--text-secondary) !important;
+}
+
+/* ── Ops / Midjourney button ─────────────────────────────── */
+.auto-midjourney-ops-button {
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+  transition: all 0.2s ease !important;
+}
+
+.auto-midjourney-ops-button:hover {
+  background: var(--glass-surface-2) !important;
+  color: var(--accent-cyan) !important;
+}
+
+/* ── Helper sidebar overlay ──────────────────────────────── */
+.auto-midjourney-helper {
+  color: var(--text-primary) !important;
+}
+
+.auto-midjourney-helper-logo span {
+  color: var(--text-muted) !important;
+}
+
+.auto-midjourney-helper-close {
+  color: var(--text-secondary) !important;
+}
+
+.auto-midjourney-helper-preview-toolbar {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ── Prompt match modal ──────────────────────────────────── */
+.aj-prompt-match-modal {
+  color: var(--text-primary) !important;
+}
+
+.aj-prompt-match-sortable {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.aj-prompt-match-textarea {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+/* ── Banner ──────────────────────────────────────────────── */
+.auto-midjourney-root .auto-midjourney-banner {
+  background: linear-gradient(90deg,
+    rgba(0, 212, 255, 0.08),
+    rgba(168, 85, 247, 0.08)) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-secondary) !important;
+}
+
+/* ── Toolbar icon settings ───────────────────────────────── */
+.auto-midjourney-toolbar-settings-icon {
+  color: var(--text-secondary) !important;
+  transition: color 0.2s !important;
+}
+
+.auto-midjourney-toolbar-settings-icon:hover {
+  color: var(--accent-cyan) !important;
+}
+
+.auto-midjourney-toolbar-clear-icon {
+  color: var(--accent-cyan) !important;
+  opacity: 0.7 !important;
+}
+
+.auto-midjourney-toolbar-clear-icon:hover {
+  opacity: 1 !important;
+}
+
+.auto-midjourney-toolbar-switch span {
+  color: var(--text-muted) !important;
+}
+
+/* ── Ant Switch ──────────────────────────────────────────── */
+.auto-midjourney-root .ant-switch {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.auto-midjourney-root .ant-switch-checked {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet)) !important;
+}
+
+/* ── Ant Checkbox ────────────────────────────────────────── */
+.auto-midjourney-root .ant-checkbox-inner {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border-2) !important;
+}
+
+.auto-midjourney-root .ant-checkbox-checked .ant-checkbox-inner {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet)) !important;
+  border-color: transparent !important;
+}
+
+/* ── Ant Radio ───────────────────────────────────────────── */
+.auto-midjourney-root .ant-radio-inner {
+  background: var(--glass-surface) !important;
+  border-color: var(--glass-border-2) !important;
+}
+
+.auto-midjourney-root .ant-radio-checked .ant-radio-inner {
+  background: var(--accent-cyan) !important;
+  border-color: var(--accent-cyan) !important;
+}
+
+/* ── Ant Slider ──────────────────────────────────────────── */
+.auto-midjourney-root .ant-slider-rail {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.auto-midjourney-root .ant-slider-track {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet)) !important;
+}
+
+.auto-midjourney-root .ant-slider-handle {
+  border-color: var(--accent-cyan) !important;
+  background: #fff !important;
+}
+
+/* ── Ant Progress ────────────────────────────────────────── */
+.auto-midjourney-root .ant-progress-bg {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet)) !important;
+}
+
+.auto-midjourney-root .ant-progress-inner {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ── Spinner / Loading ───────────────────────────────────── */
+.auto-midjourney-root .ant-spin-dot-item {
+  background: var(--accent-cyan) !important;
+}
+
+/* ── Glow animation for active elements ──────────────────── */
+@keyframes glass-pulse-cyan {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 212, 255, 0.3); }
+  50%       { box-shadow: 0 0 22px rgba(0, 212, 255, 0.6); }
+}
+
+@keyframes glass-pulse-violet {
+  0%, 100% { box-shadow: 0 0 8px rgba(168, 85, 247, 0.3); }
+  50%       { box-shadow: 0 0 22px rgba(168, 85, 247, 0.6); }
+}
+
+.auto-midjourney-toolbar-info {
+  animation: glass-pulse-cyan 3s ease-in-out infinite !important;
+}
+
+/* ── Reprompts modal ─────────────────────────────────────── */
+.aj-reprompts-preview-prompt {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-primary) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.aj-reprompts-rule {
+  background: var(--glass-surface) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.aj-reprompts-rule-option {
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+.aj-reprompts-rule-option-selected {
+  border-color: var(--accent-cyan) !important;
+  color: var(--accent-cyan) !important;
+  background: rgba(0, 212, 255, 0.1) !important;
+}
+
+/* ── Settings panel ──────────────────────────────────────── */
+.auto-midjourney-root .ant-form label {
+  color: var(--text-secondary) !important;
+}
+
+.aj-banned-default {
+  color: var(--text-muted) !important;
+}
